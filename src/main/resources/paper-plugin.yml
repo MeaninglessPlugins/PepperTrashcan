@@ -1,0 +1,5 @@
+name: PepperTrashcan
+version: '1.0-SNAPSHOT'
+main: ltd.pepper.trashcan.PepperTrashcan
+api-version: '1.18'
+
